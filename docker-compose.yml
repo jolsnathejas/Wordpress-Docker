@@ -6,7 +6,7 @@ services:
     container_name: wordpress_app
     restart: unless-stopped
     ports:
-      - "8080:80"       # Access site via http://localhost:8080
+      - "8090:80"       # Access site via http://localhost:8080
     environment:
       WORDPRESS_DB_HOST: db
       WORDPRESS_DB_USER: wpuser
